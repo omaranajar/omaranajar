@@ -9,9 +9,9 @@
 
 Full-Stack Engineer with 5+ years turning business needs into scalable, reliable web applications, from backend and APIs to the user interface. I also build AI agents and workflow automation that remove manual work.
 
-- 🚀 Shipped a complete asset-tracking platform to production in **2 months**, as the only engineer
+- 🚀 Took a complete product from idea to production on my own, fast
 - ⚡ Built system integrations handling **100,000+ transactions a day**
-- 🤖 Built AI assistants that answer business questions from company data, in the user's own language
+- 🤖 Built AI assistants that turn company data into instant answers
 
 I pick the right tool for each problem, learn fast, and focus on results the business can measure.
 
