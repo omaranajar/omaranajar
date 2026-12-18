@@ -11,7 +11,7 @@ Full-Stack Engineer with 5+ years turning business needs into scalable, reliable
 
 - 🚀 Shipped a complete asset-tracking platform to production in **2 months**, as the only engineer
 - ⚡ Built system integrations handling **100,000+ transactions a day**
-- 🤖 Built AI assistants that answer business questions from company data, in plain French or English
+- 🤖 Built AI assistants that answer business questions from company data, in the user's own language
 
 I pick the right tool for each problem, learn fast, and focus on results the business can measure.
 
