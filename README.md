@@ -1,4 +1,4 @@
-<img src="banner_github.jpeg" alt="GitHub Banner" width="100%" />
+<img src="banner_github.png" alt="GitHub Banner" width="100%" />
 
 # I'm Omar | Full-Stack Engineer | AI Agents & Workflow Automation 👋🏼: 
 [![PortFolio](https://img.shields.io/badge/-PortFolio-B7472A?style=flat-informational&logo=codacy&logoColor=white)](https://omaranajar.com/) &nbsp; 
